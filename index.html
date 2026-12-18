@@ -3,7 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Valeriia Naumenko — Graphic and UI/UX designer</title>
+<title>Valeriia Naumenko — Graphic &amp; UI/UX Designer in Warsaw</title>
+<meta name="description" content="Portfolio of Valeriia Naumenko, a graphic and UI/UX designer in Warsaw: websites, product cards, banners and advertising creatives for e-commerce. Open to work.">
+<meta name="author" content="Valeriia Naumenko">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Valeriia Naumenko — Portfolio">
+<meta property="og:title" content="Valeriia Naumenko — Graphic &amp; UI/UX Designer in Warsaw">
+<meta property="og:description" content="Websites, product cards, banners and advertising creatives for e-commerce. Open to full-time and freelance work.">
+<meta property="og:image" content="og-preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Valeriia Naumenko — graphic and UI/UX designer">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Valeriia Naumenko — Graphic &amp; UI/UX Designer in Warsaw">
+<meta name="twitter:description" content="Websites, product cards, banners and advertising creatives for e-commerce. Open to full-time and freelance work.">
+<meta name="twitter:image" content="og-preview.jpg">
 <meta name="claude:search" content="Bilingual (English and Ukrainian) portfolio of Valeriia Naumenko, a graphic and UI/UX designer in Warsaw who is open to work. Shows her photo, six projects, work experience, skills, a Telegram contact and a downloadable CV. Pastel light-blue layout with frosted glass cards.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -598,6 +614,19 @@ footer{color:#3a4a66}footer a:hover{color:#fff}
 #proj .back{visibility:hidden}
 .bkfix{display:none!important;position:fixed!important;top:92px;left:var(--bl,16px);z-index:55;margin:0!important;visibility:visible!important}
 body.inproj .bkfix{display:flex!important}
+/* UA mobile: long Ukrainian labels must not push the layout wider than the screen */
+@media (max-width:640px){
+html[lang="uk"] .hero>*,html[lang="uk"] .hero-copy,html[lang="uk"] .about>*{min-width:0;max-width:100%;box-sizing:border-box}
+html[lang="uk"] .btns{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));justify-content:stretch;width:100%;max-width:100%;box-sizing:border-box}
+html[lang="uk"] .btns>.btn{white-space:normal;min-width:0;max-width:100%;text-align:center;box-sizing:border-box}
+html[lang="uk"] .hero{overflow-x:clip}
+html[lang="uk"] .ccard .links,html[lang="uk"] .ccard .links .btn{min-width:0;max-width:100%;box-sizing:border-box}
+html[lang="uk"] .ccard .links .btn{white-space:normal}
+html[lang="uk"] .ccard .links .btn:first-child{white-space:nowrap;font-size:clamp(.74rem,3.55vw,.98rem);padding-left:12px;padding-right:12px}
+html[lang="uk"] .nav a{padding-left:clamp(8px,2.6vw,16px);padding-right:clamp(8px,2.6vw,16px)}
+html[lang="uk"] .nav{gap:0}
+html[lang="uk"] .nav a{font-size:clamp(.76rem,3.6vw,.84rem)}
+}
 </style>
 </head>
 
@@ -623,7 +652,7 @@ body.inproj .bkfix{display:flex!important}
 <div class="hero-copy">
 <span class="status rise"><i class="dot"></i><span data-k="status"></span></span>
 <span class="hi rise" data-k="hi"></span>
-<h1 class="rise" data-k="h1"></h1>
+<h1 class="rise" data-k="h1">Graphic and UI/UX designer</h1>
 <p class="lead rise" data-k="lead"></p>
 <div class="btns rise"><a class="btn" href="#work" data-k="b1"></a><button class="btn pink" id="cv" data-k="b2"></button><a class="btn tg" href="https://t.me/+380930697638" target="_blank" rel="noopener"><svg class="ic"><use href="#i-plane"/></svg><span>Telegram</span></a><a class="btn wa" href="https://wa.me/380930697638" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg><span>WhatsApp</span></a></div>
 </div>
@@ -846,7 +875,12 @@ document.querySelectorAll('[data-k]').forEach(e=>e.textContent=T[l][e.dataset.k]
 document.querySelectorAll('.tile').forEach(t=>{t.querySelector('img').alt=T[l]['t'+t.dataset.ti]});
 document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
 document.querySelectorAll('[data-rb]').forEach(tr=>{const s=T[l][tr.dataset.rb].split('|').map(w=>`${w}<svg><use href="#i-spark"/></svg>`).join('');tr.innerHTML=`<span>${s}${s}</span><span>${s}${s}</span>`});
-document.title=l==='uk'?'Валерія Науменко — графічний та UI/UX дизайнер':'Valeriia Naumenko — Graphic and UI/UX designer'}
+const SEO={en:{t:'Valeriia Naumenko — Graphic & UI/UX Designer in Warsaw',d:'Portfolio of Valeriia Naumenko, a graphic and UI/UX designer in Warsaw: websites, product cards, banners and advertising creatives for e-commerce. Open to work.',o:'Websites, product cards, banners and advertising creatives for e-commerce. Open to full-time and freelance work.',a:'Valeriia Naumenko — graphic and UI/UX designer',l:'en_US',x:'uk_UA',s:'Valeriia Naumenko — Portfolio'},
+uk:{t:'Валерія Науменко — графічний та UI/UX дизайнер у Варшаві',d:'Портфоліо Валерії Науменко, графічної та UI/UX дизайнерки у Варшаві: сайти, картки товарів, банери та рекламні креативи для e-commerce. Шукаю роботу.',o:'Сайти, картки товарів, банери та рекламні креативи для e-commerce. Шукаю роботу на повну зайнятість і фриланс.',a:'Валерія Науменко — графічна та UI/UX дизайнерка',l:'uk_UA',x:'en_US',s:'Валерія Науменко — Портфоліо'}};
+const Q=SEO[l]||SEO.en,mt=(sel,v)=>{const m=document.querySelector(sel);if(m)m.setAttribute('content',v)};
+document.title=Q.t;mt('meta[name="description"]',Q.d);mt('meta[name="author"]',l==='uk'?'Валерія Науменко':'Valeriia Naumenko');
+mt('meta[property="og:title"]',Q.t);mt('meta[property="og:description"]',Q.o);mt('meta[property="og:image:alt"]',Q.a);mt('meta[property="og:locale"]',Q.l);mt('meta[property="og:locale:alternate"]',Q.x);mt('meta[property="og:site_name"]',Q.s);
+mt('meta[name="twitter:title"]',Q.t);mt('meta[name="twitter:description"]',Q.o)}
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{setLang(b.dataset.l);route(true)});
 setLang(lang);route(true);
 const cv=document.getElementById('cv');let DL=null;
